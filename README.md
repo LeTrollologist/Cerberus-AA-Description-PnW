@@ -5,4 +5,6 @@ Styles are limited by design as the Politics and War editor is a WYSIWYG editor,
 
 Do take note that the Politics and War editor will sanitize HTML extensively, but this template offers some very unique techniques that I haven't seen being used before by other alliances who use HTML descriptions and wanted to give another shot at it.
 
+Fully compatible with mobile devices via browser. Haven't tested mobile devices using the Politics and War app yet.
+
 You may view it in action here: https://politicsandwar.com//alliance/id=15788
