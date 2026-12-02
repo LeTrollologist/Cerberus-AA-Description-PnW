@@ -11,7 +11,7 @@ HTML Description for the alliance Cerberus in Politics and War
 The alliance description/factbook editor does have HTML editing via a link, which I do not recall. Similarly to editing nation factbooks, you can also access the raw html of the editor's contents by going into your browser developer tools, disabling javascript, refreshing the page if you're on the edit page already- or going to the edit page. Once done, then you paste your HTML and submit changes.
 
 ## Testing
-Fully compatible with mobile devices via browser. Haven't tested mobile devices using the Politics and War app yet.
+Fully compatible with mobile devices via browser. Haven't tested mobile devices using the **Politics and War app yet**.
 
 ## Preview 
 You may view it in action here: https://politicsandwar.com//alliance/id=15788
