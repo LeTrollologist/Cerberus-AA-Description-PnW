@@ -1,18 +1,49 @@
 # Cerberus-AA-Description-PnW
-HTML Description for the alliance Cerberus in Politics and War
+
+HTML description template for the Cerberus alliance in Politics & War.
 
 ## Limitations
-- Styles are limited by design as the Politics and War editor is a What You See Is What You Get (WYSIWYG) editor, and this HTML relies on the existing styling within the game. 
-- Politics and War editor will sanitize HTML extensively, but this template offers some very unique techniques that I haven't seen being used before by other alliances who use HTML descriptions and wanted to give another shot at it.
-- Once Javascript is disabled, closing the tab it was disabled on and opening a new one will result in Javascript being disabled for that page. Similarly;
- - Disabling javascript on the page you're editing without refreshing will result in Javascript being ran. Refresh the tab then paste.
- 
-## How To
-The alliance description/factbook editor does have HTML editing via a link, which I do not recall. Similarly to editing nation factbooks, you can also access the raw html of the editor's contents by going into your browser developer tools, disabling javascript, refreshing the page if you're on the edit page already- or going to the edit page. Once done, then you paste your HTML and submit changes.
+
+- Styling is limited by the Politics & War editor, which uses a WYSIWYG interface and relies on the game's existing styles.
+- The editor sanitizes HTML extensively. However, this template uses several techniques that I haven't seen other alliances use before, so I wanted to experiment with them further.
+- If JavaScript is disabled on the page, closing the tab and reopening it may be necessary to keep JavaScript disabled.
+- If you disable JavaScript while already on the alliance editing page, scripts may still execute until the page is refreshed. **Refresh the page before pasting the HTML.**
+
+## Disclaimer
+
+If you've worked with HTML descriptions in Politics & War, you'll know that alliance government members can accidentally modify the description while editing the alliance page.
+
+When the description is edited through the WYSIWYG interface rather than the raw HTML editor or JavaScript method, the HTML may be rendered as editable content. This can immediately break the layout and styling.
+
+I strongly recommend keeping a backup of the original HTML. Even with these methods, accidental edits can happen, and you may need to restore or repair the description periodically.
+
+The JavaScript method is currently the only method I've found that works for HTML nation descriptions.
+
+The JS method also works with in-game messages, but it's not worth the effort. Use an updated version of BAR3, Locutus, or another trusted program.
+
+## How to Edit
+
+Politics & War provides a way to edit alliance descriptions and factbooks using raw HTML, although I don't recall the exact link to access it.
+
+Alternatively, you can access the editor's raw HTML through your browser's developer tools:
+
+1. Open the alliance editing page.
+2. Open your browser's developer tools.
+3. Disable JavaScript.
+4. Refresh the page if you're already on the editing page.
+5. Paste your HTML into the editor.
+6. Submit the changes.
+
+Make sure JavaScript is disabled before pasting. Otherwise, the editor may process the HTML and alter the description.
 
 ## Testing
-Fully compatible with mobile devices via browser. Haven't tested mobile devices using the **Politics and War app yet**.
 
-## Preview 
-You may view it in action here: https://politicsandwar.com//alliance/id=15788
+The description has been tested in mobile browsers and is fully compatible with mobile devices.
 
+I haven't tested it in the official Politics & War mobile app yet.
+
+## Preview
+
+You can view the description in action on the Cerberus alliance page:
+
+https://politicsandwar.com/alliance/id=15788
