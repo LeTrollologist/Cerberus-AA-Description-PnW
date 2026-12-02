@@ -6,7 +6,8 @@ HTML description template for the Cerberus alliance in Politics & War.
 
 - Styling is limited by the Politics & War editor, which uses a WYSIWYG interface and relies on the game's existing styles.
 - The editor sanitizes HTML extensively. However, this template uses several techniques that I haven't seen other alliances use before, so I wanted to experiment with them further.
-- If JavaScript is disabled on the page, closing the tab and reopening it may be necessary to keep JavaScript disabled.
+- If JavaScript is disabled on the page, closing the tab and reopening it will lead to Javascript being re-enabled. 
+- New tabs opened after JS is disabled will result in those tabs having JS enabled. Disabling JS via dev tools in Chrome only leads to the tab you're on javascript being disabled.
 - If you disable JavaScript while already on the alliance editing page, scripts may still execute until the page is refreshed. **Refresh the page before pasting the HTML.**
 
 ## Disclaimer
